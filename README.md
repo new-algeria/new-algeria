@@ -7,7 +7,7 @@
 Une communauté d'étudiants, de chercheurs, de développeurs et de scientifiques
 qui crée des outils numériques utiles, gratuits et accessibles, par et pour tous les Algériens.
 
-[🌐 newalgeria.org](https://www.newalgeria.org) · [📊 data-dz](https://www.data-dz.com) · [🔌 API](https://www.data-dz.com/api) · [🤖 DjazAI](https://www.data-dz.com/djazai) · [✉️ Contact](mailto:admin@newalgeria.org)
+[🌐 newalgeria.org](https://www.newalgeria.org) · [📊 data-dz](https://www.data-dz.com) · [🔌 API](https://www.data-dz.com/api) · [🤖 DjazAI](https://www.data-dz.com/djazai) · [✉️ Contact](mailto:hello@newalgeria.org)
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
@@ -110,12 +110,12 @@ docs/captures/        Captures de ce README
 
 Développeurs, data scientists, enseignants, designers… **tout le monde est le bienvenu** 💚 Le plus simple pour commencer : proposer ou voter pour une idée sur [newalgeria.org/ideas](https://www.newalgeria.org/ideas).
 
-1. Rejoins l'organisation avec le bouton **« Rejoignez-nous »** du site, ou écris à [admin@newalgeria.org](mailto:admin@newalgeria.org).
+1. Rejoins l'organisation avec le bouton **« Rejoignez-nous »** du site, ou écris à [hello@newalgeria.org](mailto:hello@newalgeria.org).
 2. Crée une branche depuis `main`, puis ouvre une pull request (chaque PR a son aperçu Vercel ; seule `main` part en production).
 3. Tous les textes visibles passent par i18next, en `fr`, `en` et `ar`.
 4. Lance `npm run lint` et `npm run build` avant d'ouvrir ta PR.
 
-Le dépôt est public : **aucun secret** ne doit y être commité. Une faille se signale en privé à admin@newalgeria.org.
+Le dépôt est public : **aucun secret** ne doit y être commité. Une faille se signale en privé à hello@newalgeria.org.
 
 ## 👥 L'équipe
 
@@ -129,7 +129,7 @@ Et tous les [membres de l'organisation](https://github.com/orgs/new-algeria/peop
 
 ## 📬 Nous suivre
 
-[GitHub](https://github.com/new-algeria) · [X](https://x.com/newalgeria_org) · [LinkedIn](https://www.linkedin.com/company/106182021/) · [admin@newalgeria.org](mailto:admin@newalgeria.org)
+[GitHub](https://github.com/new-algeria) · [X](https://x.com/newalgeria_org) · [LinkedIn](https://www.linkedin.com/company/106182021/) · [hello@newalgeria.org](mailto:hello@newalgeria.org)
 
 ---
 

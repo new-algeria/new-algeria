@@ -79,7 +79,7 @@ const Footer = () => {
             >
               GitHub
             </a>
-            <a href="mailto:admin@newalgeria.org">{t("footer.contact")}</a>
+            <a href="mailto:hello@newalgeria.org">{t("footer.contact")}</a>
             <JoinUsBtn className="dz-footer-join">{t("footer.join")}</JoinUsBtn>
           </nav>
         </div>
