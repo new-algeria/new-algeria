@@ -2,8 +2,9 @@ import React from "react";
 import { useTranslation } from "react-i18next";
 import {
   faGithub,
+  faInstagram,
   faLinkedin,
-  faXTwitter,
+  faTiktok,
 } from "@fortawesome/free-brands-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { ArrowUp } from "lucide-react";
@@ -12,12 +13,13 @@ import { MascottePied } from "./MascottePied";
 
 const socials = [
   { href: "https://github.com/new-algeria", icon: faGithub, label: "GitHub" },
-  { href: "https://x.com/newalgeria_org", icon: faXTwitter, label: "X" },
   {
     href: "https://www.linkedin.com/company/106182021/",
     icon: faLinkedin,
     label: "LinkedIn",
   },
+  { href: "https://www.instagram.com/newalgeria_org", icon: faInstagram, label: "Instagram" },
+  { href: "https://www.tiktok.com/@newalgeria_org", icon: faTiktok, label: "TikTok" },
 ];
 
 const Footer = () => {
