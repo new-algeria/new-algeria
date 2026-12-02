@@ -53,7 +53,7 @@ export const DialogueRejoindre = ({ ouvert, onOuvertChange }: DialogueRejoindreP
     }
   };
 
-  const mailtoLink = `mailto:admin@newalgeria.org?subject=${encodeURIComponent(
+  const mailtoLink = `mailto:hello@newalgeria.org?subject=${encodeURIComponent(
     t("joinUs.emailSubject")
   )}&body=${encodeURIComponent(t("joinUs.emailBody"))}`;
 

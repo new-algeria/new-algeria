@@ -5,7 +5,7 @@ import { ChevronRight } from "lucide-react";
 const ContactSection = () => {
   const { t } = useTranslation();
 
-  const mailtoLink = `mailto:admin@newalgeria.org?subject=${encodeURIComponent(
+  const mailtoLink = `mailto:hello@newalgeria.org?subject=${encodeURIComponent(
     t("contact.subject")
   )}&body=${encodeURIComponent(t("contact.body"))}`;
 
