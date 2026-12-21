@@ -4,9 +4,12 @@ import { ArrowUpRight } from "lucide-react";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { useAutoSlide } from "@/hooks/use-auto-slide";
+import { useStatsProjets } from "@/hooks/use-stats-projets";
+import { formaterNombre } from "@/lib/stats-projets";
 
 const ProjectsSection = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const stats = useStatsProjets();
   const rowRef = React.useRef<HTMLDivElement>(null);
   useAutoSlide(rowRef);
 
@@ -26,6 +29,7 @@ const ProjectsSection = () => {
           data<span className="text-[#10b981]">-dz</span>
         </>
       ),
+      stat: stats.membres,
     },
     {
       key: "apiDz",
@@ -44,6 +48,7 @@ const ProjectsSection = () => {
           <span className="text-[#8b5cf6]">/api</span>
         </>
       ),
+      stat: stats.telechargements,
     },
     {
       key: "community",
@@ -54,6 +59,7 @@ const ProjectsSection = () => {
         </span>
       ),
       name: t("projects.community.name"),
+      stat: stats.etoiles,
     },
     {
       key: "djazai",
@@ -106,6 +112,17 @@ const ProjectsSection = () => {
               <span className="dz-project-desc">
                 {t(`projects.${project.key}.description`)}
               </span>
+              {project.stat != null && (
+                <span className="dz-project-stat">
+                  <span className="dz-project-stat-value font-display">
+                    {formaterNombre(project.stat, i18n.language)}
+                  </span>
+                  <span className="dz-project-stat-label">
+                    <span className="dz-project-stat-dot" aria-hidden="true" />
+                    {t(`projects.${project.key}.stat`)}
+                  </span>
+                </span>
+              )}
               {project.status && (
                 <span className="dz-project-status">
                   <span className="dz-project-status-dot" aria-hidden="true" />

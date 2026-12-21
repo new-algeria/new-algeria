@@ -517,6 +517,50 @@ html {
   color: var(--na-ink-soft);
 }
 
+/* Chiffre en direct (membres, téléchargements, étoiles), poussé en bas de la carte */
+.dz-project-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.dz-project-stat-value {
+  font-size: 28px;
+  line-height: 1.1;
+  font-weight: 700;
+  color: var(--na-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.dz-project-stat-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--na-ink-soft);
+}
+
+.dz-project-stat-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #10b981;
+  box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5);
+  animation: dz-direct 2s ease-out infinite;
+}
+
+@keyframes dz-direct {
+  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5); }
+  70%, 100% { box-shadow: 0 0 0 7px rgba(16, 185, 129, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dz-project-stat-dot { animation: none; }
+}
+
 /* =========================================================
    Fenêtre « Rejoignez-nous »
    ========================================================= */
