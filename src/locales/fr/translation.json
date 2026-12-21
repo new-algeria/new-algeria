@@ -131,15 +131,18 @@
     "browse": "voir tous les projets",
     "dataDz": {
       "name": "data-dz",
-      "description": "La première plateforme de données ouvertes d'Algérie"
+      "description": "La première plateforme de données ouvertes d'Algérie",
+      "stat": "membres inscrits"
     },
     "apiDz": {
       "name": "data-dz/api",
-      "description": "La première plateforme d'API d'Algérie, dans la continuité de data-dz"
+      "description": "La première plateforme d'API d'Algérie, dans la continuité de data-dz",
+      "stat": "téléchargements de données"
     },
     "community": {
       "name": "Communauté",
-      "description": "Devs, data scientists, designers : rejoignez-nous sur GitHub"
+      "description": "Devs, data scientists, designers : rejoignez-nous sur GitHub",
+      "stat": "étoiles sur GitHub"
     },
     "djazai": {
       "name": "DjazAI",
