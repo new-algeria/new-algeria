@@ -419,15 +419,15 @@ html {
   margin-top: 16px;
   padding: 6px 12px;
   border-radius: 999px;
-  background: #fff4e5;
-  color: #b45309;
+  background: #e7f7f0;
+  color: #047857;
   font-size: 13px;
   font-weight: 600;
 }
 
 .dark .dz-project-status {
-  background: rgba(251, 191, 36, 0.12);
-  color: #fbbf24;
+  background: rgba(16, 185, 129, 0.14);
+  color: #34d399;
 }
 
 .dz-project-status-dot {

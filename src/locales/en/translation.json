@@ -76,7 +76,7 @@
     "we": "Founders",
     "joinTeam": "Join the team!",
     "apiPlatform": " 🌍 We have launched <0> data-dz/api </0> : <1>Algeria's first API platform</1> as a continuation of our data portal! ",
-    "djazai": "🤖 We launched <0> DjazAI </0>: <1> the first Algerian AI trained on Algeria's data </1>, answering your questions and citing its data-dz sources!",
+    "djazai": "🤖 We launched <0> DjazAI </0>: <1> the first Algerian AI that answers from Algeria's data</1>, citing its data-dz sources!",
     "openSite": "Open {{name}}",
     "previewLoading": "Loading preview…",
     "previewShow": "Show preview"
@@ -146,8 +146,9 @@
     },
     "djazai": {
       "name": "DjazAI",
-      "description": "The first Algerian AI, trained on Algeria's data",
-      "status": "Being improved"
+      "description": "The first Algerian AI that answers from Algeria's data",
+      "status": "Open to everyone",
+      "stat": "answers given"
     }
   },
   "auth": {
