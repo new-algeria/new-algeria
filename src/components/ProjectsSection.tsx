@@ -77,7 +77,8 @@ const ProjectsSection = () => {
           Djaz<span className="text-[#2f80ed]">AI</span>
         </>
       ),
-      status: t("projects.djazai.status"),
+      stat: stats.reponsesDjazai,
+      status: stats.enAttente || stats.reponsesDjazai !== null ? undefined : t("projects.djazai.status"),
     },
   ];
 

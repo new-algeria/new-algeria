@@ -1,5 +1,5 @@
 // Chiffres en direct des cartes « Projets » : membres de data-dz, téléchargements servis
-// (site et API publique) et étoiles GitHub de l'organisation. Lus depuis le navigateur,
+// (site et API publique), réponses de DjazAI et étoiles GitHub de l'organisation. Lus depuis le navigateur,
 // sans clé : l'API de data-dz est ouverte (CORS *) et l'API GitHub accepte 60 appels
 // par heure et par visiteur sans jeton.
 
@@ -9,6 +9,7 @@ export const URL_DEPOTS_GITHUB = "https://api.github.com/orgs/new-algeria/repos?
 export interface StatsDataDz {
   membres: number | null;
   telechargements: number | null;
+  reponsesDjazai: number | null;
 }
 
 export interface StatsGithub {
@@ -22,8 +23,18 @@ const entier = (valeur: unknown): number | null =>
 /** Lit la réponse de `/v1/stats` ; un champ absent (API pas encore à jour) donne `null`. */
 export function lireStatsDataDz(reponse: unknown): StatsDataDz {
   const r = (reponse ?? {}) as Record<string, unknown>;
-  return { membres: entier(r.nb_membres), telechargements: entier(r.nb_telechargements) };
+  return {
+    membres: entier(r.nb_membres),
+    telechargements: entier(r.nb_telechargements),
+    reponsesDjazai: entier(r.nb_questions_djazai),
+  };
 }
+
+/** En dessous, la carte DjazAI dit « Ouvert à tous » : un petit chiffre laisserait croire que personne ne s'en sert. */
+export const SEUIL_REPONSES_DJAZAI = 100;
+
+export const reponsesVisibles = (reponses: number | null): number | null =>
+  reponses !== null && reponses >= SEUIL_REPONSES_DJAZAI ? reponses : null;
 
 /** Additionne les étoiles des dépôts publics (les dépôts archivés comptent aussi). */
 export function lireStatsGithub(reponse: unknown): StatsGithub | null {

@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { chargerStatsDataDz, chargerStatsGithub } from "@/lib/stats-projets";
+import { chargerStatsDataDz, chargerStatsGithub, reponsesVisibles } from "@/lib/stats-projets";
 
 const CINQ_MINUTES = 5 * 60 * 1000;
 
@@ -21,6 +21,9 @@ export function useStatsProjets() {
   return {
     membres: dataDz.data?.membres ?? null,
     telechargements: dataDz.data?.telechargements ?? null,
+    reponsesDjazai: reponsesVisibles(dataDz.data?.reponsesDjazai ?? null),
+    /** Chiffres de data-dz pas encore lus : la carte DjazAI attend avant de choisir entre chiffre et statut. */
+    enAttente: dataDz.isPending,
     etoiles: github.data?.etoiles ?? null,
   };
 }
