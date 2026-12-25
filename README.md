@@ -127,6 +127,13 @@ Le dépôt est public : **aucun secret** ne doit y être commité. Une faille se
 
 Et tous les [membres de l'organisation](https://github.com/orgs/new-algeria/people) qui font vivre le projet ❤️
 
+## 📜 Licence
+
+- **Code** : [MIT](./LICENSE), © 2025-2026 New Algeria et ses contributeurs. Tu peux l'utiliser, le modifier et le redistribuer, en gardant le texte de la licence.
+- **Nom, logos, illustrations et mascotte** : « New Algeria », « data-dz », leurs logos, les images du site et le fennec ne sont pas couverts par cette licence.
+- **Composants [shadcn/ui](https://ui.shadcn.com)** : licence MIT de leurs auteurs.
+- **Contributions** : en ouvrant une pull request, tu acceptes que ton code soit publié sous la licence du dépôt.
+
 ## 📬 Nous suivre
 
 [GitHub](https://github.com/new-algeria) · [LinkedIn](https://www.linkedin.com/company/106182021/) · [Instagram](https://www.instagram.com/newalgeria_org) · [TikTok](https://www.tiktok.com/@newalgeria_org) · [hello@newalgeria.org](mailto:hello@newalgeria.org)
