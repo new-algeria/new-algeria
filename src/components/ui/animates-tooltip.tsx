@@ -93,8 +93,8 @@ export const AnimatedTooltip = ({
               alt={item.name}
               className={`object-cover !m-0 !p-0 object-top rounded-full ${
                 item.founder
-                  ? "h-20 w-20 border-green-400"
-                  : "h-16 w-16 border-purple-400"
+                  ? "h-16 w-16 sm:h-20 sm:w-20 border-green-400"
+                  : "h-12 w-12 sm:h-16 sm:w-16 border-purple-400"
               } border-2 group-hover:scale-105 group-hover:z-30 border-background relative transition duration-500`}
             />
           </a>

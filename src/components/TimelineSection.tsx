@@ -6,6 +6,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import JoinUsBtn from "./JoinUsBtn";
 import { NombreMembres } from "./NombreMembres";
+import { VisagesMembres } from "./VisagesMembres";
 import ApercuSite from "./ApercuSite";
 
 interface Collaborator {
@@ -113,9 +114,10 @@ const TimelineSection = () => {
           />
         </h2>
         <div className="max-w-2xl mx-auto flex flex-col justify-center items-center gap-2">
-          {/* Nous */}
-          <div className="flex items-center gap-2">
+          {/* L'équipe, puis la communauté */}
+          <div className="dz-visages">
             <AnimatedTooltip items={equipe} />
+            <VisagesMembres />
           </div>
           <NombreMembres className="dz-membres mt-5" />
           <div className="flex items-center gap-2 mt-2">
