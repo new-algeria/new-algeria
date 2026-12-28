@@ -674,80 +674,30 @@ html {
   color: var(--na-ink-soft);
 }
 
-.dz-join-form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.dz-join-input {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex: 1 1 220px;
-  height: 50px;
-  padding: 0 16px;
+.dz-join .dz-join-membres {
+  position: relative;
+  display: inline-block;
+  margin-top: 14px;
+  padding: 5px 12px;
   border-radius: 999px;
-  border: 1px solid rgba(15, 47, 79, 0.15);
-  background: #fff;
+  font-size: 14px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* « 769 membres dans la communauté », sous l'équipe */
+.dz-membres {
+  font-size: 17px;
   color: var(--na-ink-soft);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.dz-join-input:focus-within {
-  border-color: var(--na-green);
-  box-shadow: 0 0 0 4px rgba(13, 138, 89, 0.15);
-}
-
-.dz-join-input svg {
-  width: 18px;
-  height: 18px;
-  flex: none;
-}
-
-.dz-join-input input {
-  width: 100%;
-  min-width: 0;
-  padding: 0;
-  border: 0;
-  outline: 0;
-  box-shadow: none;
-  background: transparent;
-  color: var(--na-ink);
-  /* 16px minimum : évite le zoom automatique sur iPhone */
-  font-size: 16px;
-}
-
-.dark .dz-join-input {
-  border-color: rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.05);
-}
-
-.dz-join-submit {
-  flex: 1 1 auto;
-  height: 50px;
-  font-size: 16px;
-}
-
-.dz-join-success {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 600;
+.dz-membres strong {
+  font-size: 24px;
+  font-weight: 800;
   color: var(--na-green);
 }
 
-.dz-join-success svg {
-  width: 20px;
-  height: 20px;
-}
-
-.dz-join-error {
-  font-size: 13.5px;
-  color: #c2410c;
-}
-
-/* Carte « Écrivez-nous » : toute la carte est cliquable */
+/* Toute la carte est cliquable */
 .dz-join-write {
   display: flex;
   align-items: center;
@@ -772,7 +722,7 @@ html {
   color: var(--na-green);
 }
 
-.dz-join-write-icon svg {
+.dz-join .dz-join-write-icon svg {
   width: 20px;
   height: 20px;
 }

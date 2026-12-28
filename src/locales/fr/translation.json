@@ -111,20 +111,18 @@
   "joinUs": {
     "joinUs": "Rejoignez-nous",
     "modalHeader": "Que souhaitez-vous faire ?",
-    "joinGithub": "Rejoindre l'organisation Github",
-    "emailPlaceholder": "vous@example.com",
-    "join": "Rejoindre",
-    "writeUs": "Écrivez-nous !",
     "writeToUs": "Écrivez-nous",
-    "invitationFailure": "Échec de l'envoi de l'invitation. Veuillez réessayer plus tard.",
-    "emailSubject": "Demande de Contact - NewAlgeria",
-    "emailBody": "Bonjour,\n\nJe suis intéressé(e) par en savoir plus sur la Plateforme Numérique NewAlgeria.\n\nCordialement,",
-    "invitationSent": "Vérifiez votre boîte aux lettres, un e-mail a été envoyé!",
+    "emailSubject": "Rejoindre l'équipe New Algeria",
+    "emailBody": "Bonjour,\n\nJ'aimerais rejoindre l'équipe New Algeria.\n\nCe que je sais faire : \nMon pseudo GitHub (si j'en ai un) : \n\nÀ bientôt,",
     "modalTitle": "Rejoignez New Algeria",
     "modalSubtitle": "Construisons ensemble l'Algérie numérique de demain",
-    "writeDescription": "Une idée, un projet, une question ? Écrivez-nous.",
     "fab": "Rejoindre",
-    "fabLabel": "Rejoindre l'organisation New Algeria sur GitHub"
+    "fabLabel": "Rejoindre New Algeria",
+    "membersCount": "<0>{{nombre}}</0> membres dans la communauté",
+    "githubTitle": "Contribuer sur GitHub",
+    "githubDescription": "Découvrez nos projets et proposez une amélioration.",
+    "teamTitle": "Intégrer l'équipe",
+    "teamDescription": "Écrivez-nous ce que vous savez faire, on vous répond."
   },
   "projects": {
     "title": "Projets",
