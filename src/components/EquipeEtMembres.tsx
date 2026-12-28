@@ -6,6 +6,11 @@ import { avatarGithub, chargerVisages, IDS_GITHUB_EQUIPE, type Ecole } from "@/l
 import { cn } from "@/lib/utils";
 
 const ENP: Ecole = { sigle: "ENP", nom: "École nationale polytechnique", logo: "/assets/img/ecoles/enp.webp" };
+const USTHB: Ecole = {
+  sigle: "USTHB",
+  nom: "Université des sciences et de la technologie Houari-Boumediene",
+  logo: "/assets/img/ecoles/usthb.webp",
+};
 
 // Équipe tenue à la main : jamais de jeton GitHub dans le site.
 const FONDATEURS = [
@@ -15,6 +20,7 @@ const FONDATEURS = [
 const EQUIPE = [
   { nom: "Nadhir", photo: avatarGithub(IDS_GITHUB_EQUIPE.nadhir), ecole: ENP },
   { nom: "Mohamed", photo: avatarGithub(IDS_GITHUB_EQUIPE.mohamed), ecole: ENP },
+  { nom: "Hani", photo: avatarGithub(IDS_GITHUB_EQUIPE.hani), ecole: USTHB },
 ];
 
 /** Photo ronde avec le logo de l'école dans le coin. Jamais cliquable ; une photo illisible disparaît. */

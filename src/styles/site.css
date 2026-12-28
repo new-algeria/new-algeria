@@ -690,7 +690,7 @@ html {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 28px;
+  gap: 42px;
   width: 100%;
   padding-inline: 16px;
 }
@@ -825,6 +825,7 @@ html {
 }
 
 @media (max-width: 640px) {
+  .dz-equipe { gap: 28px; }
   .dz-fondateurs { gap: 32px; }
   .dz-fondateur-photo > img { width: 100px; height: 100px; }
   .dz-ronds { max-width: 330px; }

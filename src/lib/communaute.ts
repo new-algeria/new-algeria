@@ -16,7 +16,13 @@ const MAX_VISAGES = 6;
 const MIN_VISAGES = 3;
 
 /** Comptes GitHub de l'équipe, déjà présentée : leur photo ne revient pas parmi les membres tirés au hasard. */
-export const IDS_GITHUB_EQUIPE = { berachem: 61350744, sabri: 102315258, nadhir: 183839058, mohamed: 58011042 };
+export const IDS_GITHUB_EQUIPE = {
+  berachem: 61350744,
+  sabri: 102315258,
+  nadhir: 183839058,
+  mohamed: 58011042,
+  hani: 195878584,
+};
 
 export const avatarGithub = (id: number) => `https://avatars.githubusercontent.com/u/${id}?v=4`;
 
