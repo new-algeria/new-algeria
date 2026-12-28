@@ -674,80 +674,188 @@ html {
   color: var(--na-ink-soft);
 }
 
-.dz-join-form {
+.dz-join .dz-join-membres {
+  position: relative;
+  display: inline-block;
+  margin-top: 14px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Les fondateurs en grand, cliquables */
+.dz-equipe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  width: 100%;
+  padding-inline: 16px;
+}
+
+.dz-fondateurs,
+.dz-ronds {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-}
-
-.dz-join-input {
-  display: flex;
   align-items: center;
-  gap: 8px;
-  flex: 1 1 220px;
-  height: 50px;
-  padding: 0 16px;
-  border-radius: 999px;
-  border: 1px solid rgba(15, 47, 79, 0.15);
-  background: #fff;
-  color: var(--na-ink-soft);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.dz-join-input:focus-within {
-  border-color: var(--na-green);
-  box-shadow: 0 0 0 4px rgba(13, 138, 89, 0.15);
-}
-
-.dz-join-input svg {
-  width: 18px;
-  height: 18px;
-  flex: none;
-}
-
-.dz-join-input input {
-  width: 100%;
-  min-width: 0;
+  justify-content: center;
+  margin: 0;
   padding: 0;
-  border: 0;
-  outline: 0;
-  box-shadow: none;
-  background: transparent;
-  color: var(--na-ink);
-  /* 16px minimum : évite le zoom automatique sur iPhone */
-  font-size: 16px;
+  list-style: none;
 }
 
-.dark .dz-join-input {
-  border-color: rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.05);
-}
+.dz-fondateurs { gap: 40px; }
 
-.dz-join-submit {
-  flex: 1 1 auto;
-  height: 50px;
-  font-size: 16px;
-}
-
-.dz-join-success {
+.dz-fondateur {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 8px;
+  border-radius: 20px;
+}
+
+.dz-fondateur:focus-visible { outline: 3px solid var(--na-green); outline-offset: 6px; }
+
+.dz-fondateur-photo { position: relative; }
+
+.dz-fondateur-photo > img {
+  width: 112px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: 999px;
+  background: #e1f3ea;
+  border: 4px solid hsl(var(--background));
+  box-shadow: 0 0 0 3px var(--na-green);
+  transition: transform 0.25s ease;
+}
+
+.dz-fondateur:hover .dz-fondateur-photo > img { transform: scale(1.05); }
+
+.dz-fondateur-couronne {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 3px solid hsl(var(--background));
+  background: #f5b301;
+  color: #3b2a00;
+}
+
+.dz-fondateur-couronne svg { width: 16px; height: 16px; }
+
+.dz-fondateur-nom {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.dz-fondateur-role { font-size: 14px; color: var(--na-ink-soft); }
+
+/* L'équipe puis les membres, avec le logo de leur école : jamais cliquables */
+.dz-ronds {
+  gap: 14px;
+  min-height: 72px;
+}
+
+.dz-rond {
+  --taille: 58px;
+  position: relative;
+  width: var(--taille);
+  height: var(--taille);
+  animation: dz-rond-entree 0.45s ease both;
+}
+
+.dz-rond-equipe { --taille: 72px; }
+
+.dz-rond-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 999px;
+  background: #e1f3ea;
+}
+
+/* Le logo garde un fond blanc en thème sombre : certains sont foncés */
+.dz-rond-ecole {
+  position: absolute;
+  inset-block-end: -5px;
+  inset-inline-end: -7px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 3px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08), 0 2px 6px rgb(0 0 0 / 0.16);
+}
+
+.dz-rond-equipe .dz-rond-ecole { width: 32px; height: 32px; }
+
+.dz-rond-ecole img { width: 100%; height: 100%; object-fit: contain; border-radius: 999px; }
+
+.dz-rond-legende {
+  position: absolute;
+  inset-block-end: calc(100% + 8px);
+  left: 50%;
+  z-index: 10;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: hsl(var(--foreground));
+  color: hsl(var(--background));
+  font-size: 13px;
   font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 4px);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.dz-rond:hover .dz-rond-legende { opacity: 1; transform: translate(-50%, 0); }
+
+@keyframes dz-rond-entree {
+  from { opacity: 0; transform: translateY(8px) scale(0.8); }
+}
+
+@media (max-width: 640px) {
+  .dz-fondateurs { gap: 32px; }
+  .dz-fondateur-photo > img { width: 100px; height: 100px; }
+  .dz-ronds { max-width: 330px; }
+  .dz-rond { --taille: 54px; }
+  .dz-rond-equipe { --taille: 66px; }
+}
+
+@media (max-width: 370px) {
+  .dz-fondateurs { gap: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dz-rond { animation: none; }
+  .dz-fondateur-photo > img, .dz-rond-legende { transition: none; }
+}
+
+/* « 769 membres dans la communauté », sous l'équipe */
+.dz-membres {
+  padding-inline: 16px;
+  text-align: center;
+  font-size: 17px;
+  color: var(--na-ink-soft);
+}
+
+.dz-membres strong {
+  font-size: 24px;
+  font-weight: 800;
   color: var(--na-green);
 }
 
-.dz-join-success svg {
-  width: 20px;
-  height: 20px;
-}
-
-.dz-join-error {
-  font-size: 13.5px;
-  color: #c2410c;
-}
-
-/* Carte « Écrivez-nous » : toute la carte est cliquable */
+/* Toute la carte est cliquable */
 .dz-join-write {
   display: flex;
   align-items: center;
@@ -772,7 +880,7 @@ html {
   color: var(--na-green);
 }
 
-.dz-join-write-icon svg {
+.dz-join .dz-join-write-icon svg {
   width: 20px;
   height: 20px;
 }
@@ -945,16 +1053,6 @@ html {
   max-width: 240px;
   overflow: hidden;
   transition: opacity 0.3s ease, transform 0.3s ease, max-width 0.35s ease, padding 0.35s ease, margin 0.35s ease, background-color 0.25s ease;
-}
-
-/* En haut de page, le hero a déjà son bouton : on évite le doublon */
-.mb-nav:not(.is-scrolled) .mb-nav-join {
-  max-width: 0;
-  padding-inline: 0;
-  margin-inline-start: -10px;
-  opacity: 0;
-  transform: translateY(-8px);
-  pointer-events: none;
 }
 
 /* Logo en blanc sur le ciel, en couleur une fois la barre affichée */
@@ -1194,15 +1292,18 @@ a:hover > .mb-chevron {
     padding: 0 16px;
     font-size: 14px;
   }
-
-  .mb-nav:not(.is-scrolled) .mb-nav-join {
-    padding-inline: 0;
-    margin-inline-start: -8px;
-  }
 }
 
+/* Petits écrans : le bouton reste, plus serré, pour ne pas toucher le logo */
 @media (max-width: 370px) {
   .mb-nav-join {
+    height: 38px;
+    padding: 0 11px;
+    font-size: 13px;
+  }
+
+  /* Le nom est déjà en grand dans la page : l'emblème suffit */
+  .mb-logo span {
     display: none;
   }
 }

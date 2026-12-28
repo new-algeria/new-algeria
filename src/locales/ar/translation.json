@@ -68,6 +68,7 @@
     "title": "قيادة <0>الابتكار الرقمي</0>"
   },
   "timeline": {
+    "cofounder": "مؤسس مشارك",
     "builtAndLaunched": "🚀 قمنا بتشغيل <0> Data-Dz </0>: <1> أول منصة بيانات مفتوحة من الجزائريين </1> ، مما يمهد الطريق لعصر جديد من إمكانية الوصول إلى البيانات والابتكار!",
     "digitalExcellence": "التميز الرقمي <0>بواسطة الجزائريين</0>",
     "changelogTitle": "سجل التغييرات من المشاريع التي أطلقتها الجزائر الجديدة",
@@ -111,20 +112,18 @@
   "joinUs": {
     "joinUs": "انضم إلينا",
     "modalHeader": "ماذا تريد أن تفعل؟",
-    "joinGithub": "انضم إلى منظمة Github",
-    "emailPlaceholder": "you@example.com",
-    "join": "انضم",
-    "writeUs": "اكتب لنا!",
     "writeToUs": "اكتب لنا",
-    "invitationFailure": "فشل في إرسال الدعوة. يرجى المحاولة مرة أخرى لاحقًا.",
-    "emailSubject": "طلب اتصال - الجزائر الجديدة",
-    "emailBody": "مرحباً،\n\nأنا مهتم بمعرفة المزيد عن منصة الجزائر الرقمية الجديدة.\n\nمع أطيب التحيات،",
-    "invitationSent": "تحقق من صندوق البريد الخاص بك ، تم إرسال بريد إلكتروني!",
+    "emailSubject": "الانضمام إلى فريق New Algeria",
+    "emailBody": "مرحبًا،\n\nأود الانضمام إلى فريق New Algeria.\n\nما أجيده: \nاسم المستخدم على GitHub (إن وُجد): \n\nمع التحية،",
     "modalTitle": "انضم إلى New Algeria",
     "modalSubtitle": "لنبنِ معًا جزائر الغد الرقمية",
-    "writeDescription": "فكرة، مشروع أو سؤال؟ راسلنا.",
     "fab": "انضم",
-    "fabLabel": "انضم إلى منظمة New Algeria على GitHub"
+    "fabLabel": "انضم إلى New Algeria",
+    "membersCount": "<0>{{nombre}}</0> عضوًا في مجتمعنا",
+    "githubTitle": "ساهم على GitHub",
+    "githubDescription": "اكتشف مشاريعنا واقترح تحسينًا.",
+    "teamTitle": "انضم إلى الفريق",
+    "teamDescription": "راسلنا وأخبرنا بما تجيده، وسنرد عليك."
   },
   "projects": {
     "title": "المشاريع",

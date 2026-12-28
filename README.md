@@ -39,7 +39,7 @@ Ce dépôt contient le **site officiel de New Algeria**, [newalgeria.org](https:
 - 💡 **Boîte à idées** (`/ideas`) : propose une idée, vote pour celles des autres, commente ; l'équipe répond et fait avancer les statuts (nouvelle → à l'étude → retenue → en cours → réalisée)
 - 👤 **Comptes partagés avec data-dz** : un seul compte pour tous les sites New Algeria, profil et page publique de chaque membre (`/profile`, `/members/:pseudo`)
 - 🔔 **Notifications** : réponses de l'équipe, commentaires et réponses sur tes idées
-- 🤝 **Rejoindre la communauté** : invitation dans l'organisation GitHub
+- 🤝 **Rejoindre la communauté** : nombre de membres en direct, projets GitHub, contact de l'équipe
 - 🌍 **Trilingue** (français, anglais, arabe de droite à gauche), 🌗 thème clair ou sombre, responsive
 
 <div align="center">
@@ -74,9 +74,8 @@ Le site s'ouvre sur **http://localhost:8080** 🎉
 |---|---|
 | `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` | Projet Supabase partagé avec data-dz (déjà dans `.env.example`, publiques par nature) |
 | `VITE_URL_API` | Facultatif, API de data-dz (`https://api.data-dz.com` par défaut) |
-| `VITE_GITHUB_COLLABORATORS_TOKEN` | Facultatif : liste des membres GitHub et invitations dans l'organisation |
 
-> ⚠️ Toute variable `VITE_…` est intégrée au code envoyé au navigateur, donc **visible par tous**. N'y mets jamais un token qui a des droits d'écriture, et jamais la clé secrète de Supabase. Sans token, le site fonctionne : seules la liste des membres et l'invitation GitHub sont inactives.
+> ⚠️ Toute variable `VITE_…` est intégrée au code envoyé au navigateur, donc **visible par tous**. N'y mets jamais un jeton (GitHub ou autre), ni la clé secrète de Supabase.
 
 ### 📜 Scripts
 

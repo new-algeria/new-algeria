@@ -115,13 +115,13 @@ const Navigation = ({ solide = false }: NavigationProps) => {
           {isDark ? <Sun /> : <Moon />}
         </button>
 
-        {/* Visiteur : « Rejoignez-nous » mène à la connexion. Membre : sa photo de profil, qui ouvre le menu du compte. */}
+        {/* Visiteur : « Se connecter », toujours visible comme sur data-dz. Membre : sa photo de profil, qui ouvre le menu du compte. */}
         {session && <ClocheNotifications />}
         {session ? (
           <MenuCompte />
         ) : (
           <JoinUsBtn className="mb-pill mb-pill-green mb-nav-join">
-            {t("joinUs.joinUs")}
+            {t("auth.seConnecter")}
           </JoinUsBtn>
         )}
 

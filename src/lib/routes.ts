@@ -3,6 +3,10 @@
 /** Site data-dz : même compte (même projet Supabase), conditions d'utilisation et confidentialité communes. */
 export const URL_DATA_DZ = "https://www.data-dz.com";
 
+/** Nos projets sur GitHub, et l'adresse de contact. */
+export const URL_GITHUB = "https://github.com/new-algeria";
+export const EMAIL_CONTACT = "hello@newalgeria.org";
+
 export const routes = {
   accueil: "/",
   /** Section de la page d'accueil (ex. « services ») : fonctionne depuis n'importe quelle page. */

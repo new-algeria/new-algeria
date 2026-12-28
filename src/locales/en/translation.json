@@ -68,6 +68,7 @@
     "title": "Driving Digital <0>Innovation</0>"
   },
   "timeline": {
+    "cofounder": "Co-founder",
     "builtAndLaunched": "🚀 We have launched <0>data-dz</0>: <1>Algeria's first open data platform</1>, paving the way for a new era of data accessibility and innovation! ",
     "digitalExcellence": "Digital excellence <0>by Algerians</0>",
     "changelogTitle": "Changelog from New Algeria released projects",
@@ -111,20 +112,18 @@
   "joinUs": {
     "joinUs": "Join Us",
     "modalHeader": "What would you like to do?",
-    "joinGithub": "Join Github Organization",
-    "emailPlaceholder": "you@example.com",
-    "join": "Join",
-    "writeUs": "Write Us!",
     "writeToUs": "Write to Us",
-    "invitationFailure": "Failed to send invitation. Please try again later.",
-    "emailSubject": "Contact Request - New Algeria",
-    "emailBody": "Hello,\n\nI am interested in learning more about the New Algeria Digital Platform.\n\nBest regards,",
-    "invitationSent": "Check your mailbox, an email has been sent!",
+    "emailSubject": "Joining the New Algeria team",
+    "emailBody": "Hello,\n\nI would like to join the New Algeria team.\n\nWhat I'm good at: \nMy GitHub username (if I have one): \n\nBest regards,",
     "modalTitle": "Join New Algeria",
     "modalSubtitle": "Let's build tomorrow's digital Algeria together",
-    "writeDescription": "An idea, a project, a question? Write to us.",
     "fab": "Join",
-    "fabLabel": "Join the New Algeria organisation on GitHub"
+    "fabLabel": "Join New Algeria",
+    "membersCount": "<0>{{nombre}}</0> members in the community",
+    "githubTitle": "Contribute on GitHub",
+    "githubDescription": "Browse our projects and suggest an improvement.",
+    "teamTitle": "Join the team",
+    "teamDescription": "Tell us what you're good at and we'll get back to you."
   },
   "projects": {
     "title": "Projects",
