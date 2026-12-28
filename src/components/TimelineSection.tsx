@@ -1,54 +1,15 @@
 import React from "react";
 import { useTranslation, Trans } from "react-i18next";
 import { Timeline } from "@/components/ui/timeline";
-import { AnimatedTooltip } from "./ui/animates-tooltip";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import JoinUsBtn from "./JoinUsBtn";
 import { NombreMembres } from "./NombreMembres";
-import { VisagesMembres } from "./VisagesMembres";
+import { EquipeEtMembres } from "./EquipeEtMembres";
 import ApercuSite from "./ApercuSite";
-
-interface Collaborator {
-  id: number;
-  name: string;
-  designation: string;
-  image: string;
-  profileUrl: string;
-  founder?: boolean;
-  specialEmoji?: string;
-}
 
 const TimelineSection = () => {
   const { t } = useTranslation();
-  // Équipe tenue à la main : jamais de jeton GitHub dans le site.
-  const equipe: Collaborator[] = [
-    {
-      id: 1,
-      name: "Prosabd",
-      designation: "Founder",
-      image: "https://avatars.githubusercontent.com/u/102315258?v=4",
-      profileUrl: "https://github.com/prosabd",
-      founder: true,
-    },
-    {
-      id: 2,
-      name: "Berachem",
-      designation: "Founder",
-      image: "https://avatars.githubusercontent.com/u/61350744?v=4",
-      profileUrl: "https://github.com/Berachem",
-      founder: true,
-    },
-    {
-      id: 3,
-      name: "Hani",
-      designation: "Geomatician",
-      image: "https://avatars.githubusercontent.com/u/195878584?v=4",
-      profileUrl: "https://github.com/HaniBAHIDJ",
-      specialEmoji: "🌍",
-    },
-  ];
-
   // Même logo et même nom que dans la section « Projets » (teinte violette pour l'API, bleue pour DjazAI).
   const logoProjet = (teinte: string, nom: React.ReactNode, alt: string) => (
     <span className="dz-timeline-logo">
@@ -114,11 +75,7 @@ const TimelineSection = () => {
           />
         </h2>
         <div className="max-w-2xl mx-auto flex flex-col justify-center items-center gap-2">
-          {/* L'équipe, puis la communauté */}
-          <div className="dz-visages">
-            <AnimatedTooltip items={equipe} />
-            <VisagesMembres />
-          </div>
+          <EquipeEtMembres />
           <NombreMembres className="dz-membres mt-5" />
           <div className="flex items-center gap-2 mt-2">
             <JoinUsBtn />

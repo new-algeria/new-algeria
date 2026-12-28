@@ -685,55 +685,160 @@ html {
   background: rgba(255, 255, 255, 0.18);
 }
 
-/* L'équipe, puis des photos de membres sans nom ni lien, qui se chevauchent */
-.dz-visages {
+/* Les fondateurs en grand, cliquables */
+.dz-equipe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  width: 100%;
+  padding-inline: 16px;
+}
+
+.dz-fondateurs,
+.dz-ronds {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  min-height: 80px;
-  padding-inline: 16px 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-/* Compense le chevauchement du premier rond (et du dernier de l'équipe sur la même ligne) */
-.dz-visages-membres {
+.dz-fondateurs { gap: 40px; }
+
+.dz-fondateur {
   display: flex;
-  padding-inline-start: 28px;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 20px;
 }
 
-.dz-visage {
-  width: 56px;
-  height: 56px;
-  margin-inline-start: -14px;
-  overflow: hidden;
+.dz-fondateur:focus-visible { outline: 3px solid var(--na-green); outline-offset: 6px; }
+
+.dz-fondateur-photo { position: relative; }
+
+.dz-fondateur-photo > img {
+  width: 112px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: 999px;
+  background: #e1f3ea;
+  border: 4px solid hsl(var(--background));
+  box-shadow: 0 0 0 3px var(--na-green);
+  transition: transform 0.25s ease;
+}
+
+.dz-fondateur:hover .dz-fondateur-photo > img { transform: scale(1.05); }
+
+.dz-fondateur-couronne {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
   border-radius: 999px;
   border: 3px solid hsl(var(--background));
-  background: #e1f3ea;
-  animation: dz-visage-entree 0.45s ease both;
+  background: #f5b301;
+  color: #3b2a00;
 }
 
-.dz-visage img {
+.dz-fondateur-couronne svg { width: 16px; height: 16px; }
+
+.dz-fondateur-nom {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.dz-fondateur-role { font-size: 14px; color: var(--na-ink-soft); }
+
+/* L'équipe puis les membres, avec le logo de leur école : jamais cliquables */
+.dz-ronds {
+  gap: 14px;
+  min-height: 72px;
+}
+
+.dz-rond {
+  --taille: 58px;
+  position: relative;
+  width: var(--taille);
+  height: var(--taille);
+  animation: dz-rond-entree 0.45s ease both;
+}
+
+.dz-rond-equipe { --taille: 72px; }
+
+.dz-rond-photo {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  border-radius: 999px;
+  background: #e1f3ea;
 }
 
-@keyframes dz-visage-entree {
+/* Le logo garde un fond blanc en thème sombre : certains sont foncés */
+.dz-rond-ecole {
+  position: absolute;
+  inset-block-end: -5px;
+  inset-inline-end: -7px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 3px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08), 0 2px 6px rgb(0 0 0 / 0.16);
+}
+
+.dz-rond-equipe .dz-rond-ecole { width: 32px; height: 32px; }
+
+.dz-rond-ecole img { width: 100%; height: 100%; object-fit: contain; border-radius: 999px; }
+
+.dz-rond-legende {
+  position: absolute;
+  inset-block-end: calc(100% + 8px);
+  left: 50%;
+  z-index: 10;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: hsl(var(--foreground));
+  color: hsl(var(--background));
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 4px);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.dz-rond:hover .dz-rond-legende { opacity: 1; transform: translate(-50%, 0); }
+
+@keyframes dz-rond-entree {
   from { opacity: 0; transform: translateY(8px) scale(0.8); }
 }
 
 @media (max-width: 640px) {
-  .dz-visages-membres { padding-inline-start: 0; }
+  .dz-fondateurs { gap: 32px; }
+  .dz-fondateur-photo > img { width: 100px; height: 100px; }
+  .dz-ronds { max-width: 330px; }
+  .dz-rond { --taille: 54px; }
+  .dz-rond-equipe { --taille: 66px; }
+}
 
-  .dz-visage {
-    width: 44px;
-    height: 44px;
-    margin-inline-start: -12px;
-  }
+@media (max-width: 370px) {
+  .dz-fondateurs { gap: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .dz-visage { animation: none; }
+  .dz-rond { animation: none; }
+  .dz-fondateur-photo > img, .dz-rond-legende { transition: none; }
 }
 
 /* « 769 membres dans la communauté », sous l'équipe */
